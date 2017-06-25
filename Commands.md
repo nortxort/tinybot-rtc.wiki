@@ -4,9 +4,9 @@ The default prefix `!` for commands can be changed within the [config](https://g
 
 
 #### L1 Commands.
-[p]**kill** - kills the bot. *NOTE: this most likely will throw an error.*
+[p]**kill** - kills the bot.
 
-<strike>[p]**reboot** - reboots the bot.</strike>
+[p]**reboot** - reboots the bot.
 
 *These commands are ONLY available if the bot is using the room owner account.*
 
@@ -101,6 +101,10 @@ The default prefix `!` for commands can be changed within the [config](https://g
 
 [p]**uinfo** (username) - shows info about a room user.
 
+[p]**cam** (username) - allows a user to broadcast if green room is enabled. *NOTE: If no user name is provided, then the user sending the command will be allowed.*
+
+[p]**close** (username) - close a users broadcast.
+
 #### L5 Commands (if enabled).
 [p]**v** - shows version info.
 
@@ -152,4 +156,3 @@ The default prefix `!` for commands can be changed within the [config](https://g
 
 #### L5 PM Commands.
 [p]**opme** (key) - makes a user a bot controller or super bot controller. A valid key is needed.
-
