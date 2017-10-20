@@ -122,8 +122,6 @@ The default prefix `!` for commands can be changed within the [config](https://g
 
 [p]**wp** - show who is playing the current track.
 
-[p]**spy** (roomname) - shows status of a room. 
-
 [p]**acspy** (account) - shows status of a tinychat account.
 
 [p]**urb** (search term) - finds a definition of a search term on urbandictionary.
