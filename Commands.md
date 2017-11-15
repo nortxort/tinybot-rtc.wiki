@@ -105,6 +105,12 @@ The default prefix `!` for commands can be changed within the [config](https://g
 
 [p]**close** (username) - close a users broadcast.
 
+[p]**sbl** (username) - search the banlist.
+
+[p]**fg** (search index) - forgive a user(by index) from the banlist search.
+
+[p]**unb** (username) - unban a user by username. use / to unban last banned user.
+
 #### L5 Commands (if enabled).
 [p]**v** - shows version info.
 
